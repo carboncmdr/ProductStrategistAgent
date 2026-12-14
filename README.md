@@ -37,8 +37,8 @@ Focus on passive income (no courses / services / agency operations); channels fo
 
 ## License & Attribution
 
-Copyright (c) 2026 xhqing and contributors · Released under the [MIT License](LICENSE.md).
+Copyright (c) 2026 carboncmdr and contributors · Released under the [MIT License](LICENSE.md).
 
-**Attribution**: If you use or reference this project, please credit **xhqing**, keep the copyright notice, and cite the source (this repository).
+**Attribution**: If you use or reference this project, please credit **carboncmdr**, keep the copyright notice, and cite the source (this repository).
 
-**Project**: [ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent)
+**Project**: [ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent)
